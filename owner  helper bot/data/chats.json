@@ -1,0 +1,178 @@
+[
+  {
+    "id": -1005640352052,
+    "title": "Ban maro",
+    "type": "supergroup",
+    "owner_id": 5657720748,
+    "bot_is_admin": true,
+    "bot_status": "admin",
+    "default_rights": {
+      "change_info": false,
+      "post_messages": false,
+      "edit_messages": false,
+      "delete_messages": false,
+      "ban_users": false,
+      "invite_users": false,
+      "pin_messages": false,
+      "manage_call": false,
+      "manage_topics": false,
+      "add_admins": false,
+      "anonymous": false
+    },
+    "content_filter": {
+      "stickers": false,
+      "videos": false,
+      "gifs": false,
+      "photos": false,
+      "posts": false,
+      "documents": false,
+      "audio": false
+    },
+    "schedule": {
+      "enabled": false,
+      "apply_to_admins": false,
+      "restricted": {
+        "stickers": false,
+        "videos": false,
+        "gifs": false,
+        "photos": false,
+        "posts": false,
+        "documents": false,
+        "audio": false
+      }
+    },
+    "anti_nuke": {
+      "enabled": false
+    },
+    "log_config": {
+      "joins": false,
+      "left": false,
+      "join_requests": false,
+      "bot_added": false,
+      "punishments": false,
+      "media": false,
+      "ban_mute": false,
+      "warns": false,
+      "admin": false,
+      "settings": false,
+      "roles": false,
+      "tag_edited": false
+    },
+    "auto_approve": {
+      "enabled": false
+    },
+    "updated_at": "2026-12-30T16:51:53.9129913Z",
+    "last_verified_at": "2026-12-30T16:51:53.9129913Z"
+  },
+  {
+    "id": -1005749175595,
+    "title": "Testing sex",
+    "type": "supergroup",
+    "owner_id": 6936895696,
+    "bot_is_admin": true,
+    "bot_status": "admin",
+    "default_rights": {
+      "change_info": false,
+      "post_messages": false,
+      "edit_messages": false,
+      "delete_messages": false,
+      "ban_users": false,
+      "invite_users": false,
+      "pin_messages": false,
+      "manage_call": false,
+      "manage_topics": false,
+      "add_admins": false,
+      "anonymous": false
+    },
+    "managed_admins": {
+      "8355738329": {
+        "user_id": 8355738329,
+        "name": "≛⃝°᭄°𝗚𝗨𝗥𝗨°᭄࿐🕊 (@Gurujaat)",
+        "username": "Gurujaat",
+        "rights": {
+          "change_info": false,
+          "post_messages": false,
+          "edit_messages": false,
+          "delete_messages": true,
+          "ban_users": true,
+          "invite_users": true,
+          "pin_messages": true,
+          "manage_call": true,
+          "manage_topics": false,
+          "add_admins": false,
+          "anonymous": false
+        },
+        "promoted_by_bot": true,
+        "ban_revoked_until": "0001-01-01T00:00:00Z",
+        "updated_at": "2026-12-30T15:48:57.1320815Z"
+      },
+      "9080910944": {
+        "user_id": 9080910944,
+        "name": "𓆩꯭ʟᴜ꯭ᷝᴄᷟɪꜰᴇ꯭፝֟ʀ꯭𓆪",
+        "rights": {
+          "change_info": false,
+          "post_messages": false,
+          "edit_messages": false,
+          "delete_messages": true,
+          "ban_users": false,
+          "invite_users": true,
+          "pin_messages": true,
+          "manage_call": true,
+          "manage_topics": false,
+          "add_admins": false,
+          "anonymous": false
+        },
+        "promoted_by_bot": true,
+        "ban_revoked_until": "2026-12-31T15:07:01.2458431Z",
+        "restore_ban_right": true,
+        "updated_at": "2026-12-30T15:07:01.2458431Z"
+      }
+    },
+    "content_filter": {
+      "stickers": false,
+      "videos": false,
+      "gifs": false,
+      "photos": false,
+      "posts": false,
+      "documents": false,
+      "audio": false
+    },
+    "schedule": {
+      "enabled": false,
+      "apply_to_admins": false,
+      "restricted": {
+        "stickers": false,
+        "videos": false,
+        "gifs": false,
+        "photos": false,
+        "posts": false,
+        "documents": false,
+        "audio": false
+      }
+    },
+    "anti_nuke": {
+      "enabled": true,
+      "daily_ban_limit": 2,
+      "burst_demote_max": 3
+    },
+    "log_config": {
+      "joins": false,
+      "left": false,
+      "join_requests": false,
+      "bot_added": false,
+      "punishments": false,
+      "media": false,
+      "ban_mute": false,
+      "warns": false,
+      "admin": false,
+      "settings": false,
+      "roles": false,
+      "tag_edited": false
+    },
+    "auto_approve": {
+      "enabled": false
+    },
+    "updated_at": "2026-12-30T16:51:53.2773663Z",
+    "last_verified_at": "2026-12-30T16:51:53.2773663Z"
+  }
+]

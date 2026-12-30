@@ -1,0 +1,42 @@
+{
+  "doc_6300564075151625214": {
+    "safe": true,
+    "category": "none",
+    "checked_at": "2026-12-30T16:46:54.7489283Z"
+  },
+  "doc_6300865500251425417": {
+    "safe": false,
+    "category": "nudity",
+    "confidence": 0.6847,
+    "reason": "Detected explicit NSFW content (exposed male genitalia) locally via NudeNet.",
+    "checked_at": "2026-12-30T16:47:06.8663405Z"
+  },
+  "doc_6300981683411750123": {
+    "safe": false,
+    "category": "nudity",
+    "confidence": 0.7298,
+    "reason": "Detected explicit NSFW content (exposed female genitalia) locally via NudeNet.",
+    "checked_at": "2026-12-30T16:46:43.2592117Z"
+  },
+  "doc_6301022511370866845": {
+    "safe": false,
+    "category": "nudity",
+    "confidence": 0.6967,
+    "reason": "Detected explicit NSFW content (exposed female genitalia) locally via NudeNet.",
+    "checked_at": "2026-12-30T16:47:09.197199Z"
+  },
+  "doc_6321328803213741270": {
+    "safe": false,
+    "category": "nudity",
+    "confidence": 0.5642,
+    "reason": "Detected explicit NSFW content (exposed breast) locally via NudeNet.",
+    "checked_at": "2026-12-30T16:32:30.5672829Z"
+  },
+  "doc_6329829432550755960": {
+    "safe": false,
+    "category": "nudity",
+    "confidence": 0.4876,
+    "reason": "Detected explicit NSFW content (exposed male genitalia) locally via NudeNet.",
+    "checked_at": "2026-12-30T16:44:54.8777699Z"
+  }
+}
